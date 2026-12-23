@@ -1,4 +1,4 @@
-### ¡Hola! Soy Martin (@matromy96) 👋
+### ¡Bienvenid@ a mi página de github! (@matromy96) 👋
 
 Estudiante de Ingeniería Civil Informática en Chile, desarrollador indie y productor de hip-hop en mis ratos libres.
 
