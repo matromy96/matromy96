@@ -5,7 +5,7 @@ Estudiante de Ingeniería Civil Informática en Chile, desarrollador indie y pro
 - 🔭 **En qué estoy trabajando:** *Pepotromy 2* (RPG Maker MV), *Mom Sent Me to the Store* (HTML5/JS) y *Matro-Bot* para mi servidor de Discord.
 - 🌱 **Aprendiendo:** Estructuras de datos, Java (POO) y desarrollo web.
 - 🎮 **También me encuentras en:** [Newgrounds](https://martoline.newgrounds.com/) | [Mi rincón musical](https://matromy96.github.io/rincon-matromy/)
-- ☕ **Puedes apoyarme en:** [Ko-Fi](https://ko-fi.com/matromy96)
+- ☕ **Puedes apoyarme en:** [Ko-Fi](https://ko-fi.com/matromy96) [¡Comisiones y más!]
 
 #### 🛠️ Lenguajes y herramientas
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
