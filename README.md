@@ -1,10 +1,10 @@
-### ¡Bienvenid@s a mi página de github! (@matromy96) 👋 
+### ¡Bienvenid@s a mi página de github! (@matromy96) 👋🐱 
 
-Soy Estudiante de Ingeniería Civil Informática en Chile, desarrollador indie y productor de hip-hop en mis ratos libres.
+Estudiante de Ingeniería Civil Informática en Chile, desarrollador indie y productor de hip-hop en mis ratos libres.
 
-- 🔭 **En qué estoy trabajando:** *PEPOTROMY II* (RPG Maker MV), *Mom Sent Me to the Store* (HTML5/JS) y *Matro-Bot* para mi servidor de Discord.
+- 🔭 **En qué estoy trabajando:** *Pepotromy 2* (RPG Maker MV), *Mom Sent Me to the Store* (HTML5/JS) y *Matro-Bot* para mi servidor de Discord.
 - 🌱 **Aprendiendo:** Estructuras de datos, Java (POO) y desarrollo web.
-- 🎮 **También me encuentras en:** [Newgrounds](https://matromy96.newgrounds.com) | [Mi rincón musical](https://matromy96.github.io/rincon-matromy/)
+- 🎮 **También me encuentras en:** [Newgrounds](https://martoline.newgrounds.com/) | [Mi rincón musical](https://matromy96.github.io/rincon-matromy/)
 
 #### 🛠️ Lenguajes y herramientas
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
